@@ -1,0 +1,38 @@
+{
+  "expo": {
+    "name": "ShowSpace 3D",
+    "slug": "showspace-3d-buyer",
+    "version": "1.0.0",
+    "icon": "./assets/images/app-logo.png",
+    "orientation": "portrait",
+    "scheme": "showspace",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "vn.showspace.buyer"
+    },
+    "android": {
+      "package": "vn.showspace.buyer",
+      "permissions": ["android.permission.CAMERA"]
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "single",
+      "favicon": "./assets/images/app-logo.png"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-font",
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Cho phép ShowSpace 3D sử dụng camera để quét mã QR showroom."
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}
